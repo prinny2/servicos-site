@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PDF vira planilha hoje · Vinícius Freire, dados</title>
-<meta name="description" content="PDF, extrato e planilha bagunçada viram Excel limpo no mesmo dia. Amostra grátis em 30 minutos. Belém-PA, atendimento em todo o Brasil.">
+<meta name="description" content="PDF vira Excel no mesmo dia. Amostra grátis de 1 página no WhatsApp, em 30 minutos. Pacote de R$ 120 no Pix, entrega em até 6 horas. Belém-PA, atendimento em todo o Brasil.">
 <meta property="og:title" content="Seu PDF vira planilha hoje">
-<meta property="og:description" content="Amostra grátis em 30 minutos. Pacote do dia: R$ 120 no Pix, entrega em até 6 horas.">
+<meta property="og:description" content="Mande 1 página no WhatsApp. Amostra grátis em 30 minutos. Pacote do dia: R$ 120 no Pix, entrega em até 6 horas.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -38,9 +38,12 @@ h1 em{font-style:italic;color:var(--verde)}
 .vis{position:relative;height:440px}
 .pdf{position:absolute;left:0;top:10px;width:58%;height:380px;background:var(--branco);border:1px solid var(--linha);border-radius:6px;box-shadow:0 24px 50px -28px rgba(21,23,27,.35);padding:22px 20px;transform:rotate(-3deg)}
 .pdf .t{font:500 11px/1 "IBM Plex Mono";color:var(--cinza);display:flex;justify-content:space-between;margin-bottom:18px}
-.pdf .l{height:7px;background:#E3DED2;border-radius:3px;margin:9px 0}
-.pdf .bl{display:grid;grid-template-columns:28% 46% 18%;gap:4%;margin:11px 0}.pdf .bl i{height:7px;background:#D6D0C2;border-radius:3px}
-.pdf .carimbo{position:absolute;right:18px;bottom:22px;border:1.5px solid #B9B2A3;color:#9A9384;font:500 10px/1 "IBM Plex Mono";padding:6px 8px;transform:rotate(-8deg);border-radius:3px}
+.pdf .loja{font:400 26px/1.05 "Instrument Serif",Georgia,serif;margin:6px 0 8px}
+.pdf .meta{font:12px/1.45 "IBM Plex Mono",monospace;color:var(--cinza)}
+.pdf .item{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;padding:9px 0;border-top:1px dashed var(--linha)}
+.pdf .total{display:flex;justify-content:space-between;margin-top:8px;padding-top:10px;border-top:1.5px solid var(--tinta);font-weight:600}
+.pdf .carimbo{position:absolute;right:16px;bottom:18px;border:1.5px solid #B9B2A3;color:#9A9384;font:500 10px/1 "IBM Plex Mono";padding:6px 8px;transform:rotate(-8deg);border-radius:3px}
+.aviso-teste{margin-top:10px;font-size:12.5px;color:var(--cinza)}
 .seta{position:absolute;left:calc(38% - 36px);top:70px;width:70px;height:70px;border-radius:50%;background:var(--ambar);display:grid;place-items:center;font-size:28px;z-index:3;box-shadow:0 10px 24px -10px rgba(232,163,61,.8)}
 .xls{position:absolute;right:0;bottom:0;width:62%;background:var(--branco);border:1px solid var(--linha);border-radius:8px;box-shadow:0 30px 60px -30px rgba(14,90,71,.45);overflow:hidden;z-index:2}
 .xls .barra{background:var(--verde);color:#E9F2EE;font:500 11px/1 "IBM Plex Mono";padding:10px 14px;display:flex;justify-content:space-between}
@@ -116,39 +119,45 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <body>
 <div class="w">
 <nav><div class="marca">Vinícius Freire <span>· dados</span></div>
-<div class="links"><a href="#como">Como funciona</a><a href="#precos">Preços</a><a href="#perguntas">Perguntas</a><a href="#pedir">Pedir amostra</a></div></nav>
+<div class="links"><a href="#como">Como funciona</a><a href="#precos">Fora do pacote</a><a href="#perguntas">Perguntas</a><a href="#pedir">Pedir amostra</a></div></nav>
 
 <header class="hero">
 <div>
 <div class="kick">Belém-PA · atendimento em todo o Brasil</div>
 <h1 class="serif">Seu PDF vira planilha <em>hoje.</em></h1>
 <p class="sub">Extrato, relatório, nota e tabela travada em PDF viram Excel limpo, conferido e pronto para usar. Sem digitar nada de novo.</p>
-<div class="ctas"><a class="bt p" href="#pedir">Quero uma amostra grátis →</a><a class="bt s" href="#oferta">Ver o pacote de R$ 120</a></div>
+<div class="ctas"><a class="bt p" data-zap href="#pedir">Quero a amostra no WhatsApp →</a><a class="bt s" href="#oferta">Ver o pacote de R$ 120</a></div>
 <p class="nota">Amostra de 1 página ou 50 linhas em até 30 minutos, antes de qualquer pagamento.</p>
 </div>
-<div class="vis" aria-label="Ilustração: um PDF que vira planilha">
-<div class="pdf"><div class="t"><span>extrato_dezembro.pdf</span><span>pág. 1/8</span></div>
-<div class="l" style="width:55%"></div><div class="l" style="width:35%"></div>
-<div class="bl"><i></i><i></i><i></i></div><div class="bl"><i></i><i></i><i></i></div><div class="bl"><i></i><i></i><i></i></div>
-<div class="bl"><i></i><i></i><i></i></div><div class="bl"><i></i><i></i><i></i></div><div class="bl"><i></i><i></i><i></i></div>
-<div class="bl"><i></i><i></i><i></i></div><div class="bl"><i></i><i></i><i></i></div>
+<div>
+<div class="vis" aria-label="Teste real: cinco recibos digitalizados viraram uma planilha, 25 de 25 campos">
+<div class="pdf"><div class="t"><span>recibo_01.pdf</span><span>teste</span></div>
+<p class="loja">Papelaria Aurora</p>
+<p class="meta">11.222.333/0001-81<br>01/12/2026</p>
+<p class="item"><span>Papel A4</span><span>× 2</span></p>
+<p class="item"><span>Caneta azul</span><span>× 10</span></p>
+<p class="total"><span>Total</span><span>128,40</span></p>
 <div class="carimbo">DIGITALIZADO</div></div>
 <div class="seta" aria-hidden="true">→</div>
-<div class="xls"><div class="barra"><span>extrato_dezembro.xlsx</span><span>48 linhas</span></div>
-<table><thead><tr><th>Data</th><th>Descrição</th><th style="text-align:right">Valor</th></tr></thead>
-<tbody><tr><td>02/12</td><td>Aluguel sala</td><td class="v">-2.400,00</td></tr>
-<tr><td>03/12</td><td>Honorários</td><td class="v ok">8.750,00</td></tr>
-<tr><td>05/12</td><td>DAS Simples</td><td class="v">-612,40</td></tr>
-<tr><td>09/12</td><td>Energia</td><td class="v">-318,90</td></tr>
-<tr><td>12/12</td><td>Recebimento NF 214</td><td class="v ok">3.200,00</td></tr></tbody></table>
-<div class="rod">✓ saldo confere com o PDF · 0 campos ilegíveis</div></div>
+<div class="xls"><div class="barra"><span>recibos.xlsx</span><span>5 linhas</span></div>
+<table><thead><tr><th>Data</th><th>Emitente</th><th style="text-align:right">Valor</th></tr></thead>
+<tbody>
+<tr><td>01/12</td><td>Papelaria Aurora</td><td class="v">128,40</td></tr>
+<tr><td>02/12</td><td>Mercado Horizonte</td><td class="v">76,25</td></tr>
+<tr><td>03/12</td><td>Oficina do Norte</td><td class="v">340,00</td></tr>
+<tr><td>04/12</td><td>Casa das Plantas</td><td class="v">59,90</td></tr>
+<tr><td>05/12</td><td>Grafica Tucuma</td><td class="v ok">215,50</td></tr>
+</tbody></table>
+<div class="rod">✓ teste interno · 25 de 25 campos · 0 ilegíveis</div></div>
+</div>
+<p class="aviso-teste">Recibos do teste, feitos para medir a leitura. Não são de cliente.</p>
 </div>
 </header>
 </div>
 
 <div class="prova"><div class="w">
 <div><div class="n serif">25<small>/25</small></div><p>campos certos no teste com recibos digitalizados</p></div>
-<div><div class="n serif">330</div><p>páginas por minuto de leitura, no próprio computador</p></div>
+<div><div class="n serif">30<small>min</small></div><p>para a amostra de 1 página ou 50 linhas, antes do Pix</p></div>
 <div><div class="n serif">0</div><p>falhas de leitura em 32 PDFs, metade escaneados</p></div>
 <div><div class="n serif">6<small>h</small></div><p>prazo máximo do pacote do dia, depois do Pix</p></div>
 </div></div>
@@ -158,7 +167,7 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <h2 class="serif">Você vê o resultado antes de pagar.</h2>
 <p class="lead">Nada de orçamento demorado. Você manda um pedaço, eu devolvo pronto, e só então combinamos o resto.</p>
 <div class="passos">
-<div class="passo"><div class="num serif">1</div><h3>Mande o arquivo</h3><p>Pelo formulário abaixo. Diga o que quer na planilha: colunas, formato de data, o que separar.</p></div>
+<div class="passo"><div class="num serif">1</div><h3>Mande 1 página</h3><p>No WhatsApp. Diga as colunas: data, descrição, valor, o que separar. O formulário é só para quem ainda não tem o arquivo.</p></div>
 <div class="passo"><div class="num serif">2</div><h3>Receba a amostra</h3><p>Em até 30 minutos, 1 página ou 50 linhas prontas, sem custo. Se não servir, acabou aí.</p></div>
 <div class="passo"><div class="num serif">3</div><h3>Pix e entrega</h3><p>Aprovou a amostra? Pix, e o arquivo completo chega em até 6 horas, com o relatório do que foi conferido.</p></div>
 </div>
@@ -178,23 +187,16 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <div class="preco">
 <div class="v serif"><sup>R$</sup>120</div>
 <p>no Pix · entrega em até 6 horas</p>
-<a class="bt" href="#pedir">Pedir agora →</a>
+<a class="bt" data-zap href="#pedir">Mandar 1 página no WhatsApp →</a>
 </div>
 </div>
 </div>
 
 <section id="precos"><div class="w">
-<div class="kick">Preços</div>
-<h2 class="serif">Trabalhos maiores, preço fechado.</h2>
-<p class="lead">Você sabe o valor antes de começar. Volumes acima destes: orçamento por página, sem surpresa.</p>
-<div class="cards">
-<div class="card"><h3>PDF para planilha</h3><p class="inc">Até 12 páginas com texto. Mesmo dia ou 24 h.</p><div class="rs"><b>R$ 160</b><span>1 arquivo</span></div></div>
-<div class="card"><h3>Limpeza de planilha</h3><p class="inc">Até 5.000 linhas. Duplicatas, padronização, CPF e CNPJ conferidos. 24 h.</p><div class="rs"><b>R$ 160</b><span>regra por escrito</span></div></div>
-<div class="card"><h3>OCR em lote</h3><p class="inc">Até 40 páginas impressas e legíveis viram PDF pesquisável e texto. 24 h.</p><div class="rs"><b>R$ 90</b><span>por pacote</span></div></div>
-<div class="card"><h3>Tabelas difíceis</h3><p class="inc">Várias tabelas por página, colunas tortas, quebras. Até 20 páginas. 24 h.</p><div class="rs"><b>R$ 280</b><span>com conferência</span></div></div>
-<div class="card"><h3>Pesquisa com fonte</h3><p class="inc">Ficha de até 8 empresas, cada informação com o link de onde veio. 1 dia.</p><div class="rs"><b>R$ 450</b><span>por ficha</span></div></div>
-<div class="card"><h3>Automação em Python</h3><p class="inc">Um formato de entrada, um Excel de saída, com teste e modo de usar. 2 a 3 dias.</p><div class="rs"><b>R$ 500</b><span>1 rotina</span></div></div>
-</div>
+<div class="kick">Se passar do pacote</div>
+<h2 class="serif">Eu orço antes de começar.</h2>
+<p class="lead">Mais de 8 páginas, mais de 2.000 linhas, tabela torta, várias bases ou um script. O valor fecha antes de eu mexer no arquivo. O pacote do dia continua R$ 120.</p>
+<div class="ctas"><a class="bt p" data-zap href="#pedir">Mandar o arquivo no WhatsApp →</a></div>
 </div></section>
 
 <section style="padding-top:0"><div class="w">
@@ -224,36 +226,39 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <details><summary>E se o PDF for foto ou escaneado?</summary><p>Funciona quando a imagem está legível. Mando a amostra antes, então você vê a qualidade sem pagar. Manuscrito e foto tremida ficam fora do pacote do dia.</p></details>
 <details><summary>Como pago?</summary><p>Pix, depois de aprovar a amostra. O trabalho completo começa quando o pagamento aparece. Você recebe recibo.</p></details>
 <details><summary>E se tiver erro na planilha?</summary><p>Uma revisão está incluída. Aponte o que não bateu e eu corrijo sem custo.</p></details>
-<details><summary>Posso mandar documento com dado pessoal?</summary><p>Antes de mandar, combinamos como o arquivo é tratado. Use o formulário só para descrever o trabalho e, se quiser, uma página sem dados sensíveis.</p></details>
+<details><summary>Posso mandar documento com dado pessoal?</summary><p>A amostra pode ser uma página sem dado sensível. Se o arquivo tiver dado pessoal, combinamos o tratamento no WhatsApp antes de você enviar o restante.</p></details>
 <details><summary>Atende fora de Belém?</summary><p>Sim. Tudo é feito online, para qualquer cidade.</p></details>
 </div></section>
 
 <section id="pedir" style="padding-top:0"><div class="w form">
 <div>
 <div class="kick">Amostra grátis</div>
-<h2 class="serif">Conte o que você precisa.</h2>
-<p class="lead">Respondo em até 30 minutos no horário comercial, com a amostra ou com as perguntas que faltam.</p>
-<div class="en"><b>English.</b> PDF to Excel, spreadsheet cleanup and data automation, done the same day. Free sample in 30 minutes. Small jobs from US$ 28. Write in English below.</div>
+<h2 class="serif">Mande 1 página no WhatsApp.</h2>
+<p class="lead">Respondo em até 30 minutos no horário comercial, com a amostra. Sem o arquivo agora, descreva o pedido no formulário.</p>
+<div class="ctas"><a class="bt p" data-zap href="#pedir">Abrir o WhatsApp →</a></div>
+<div class="en"><b>English.</b> PDF to Excel the same day. Free 1-page sample in 30 minutes. The day package is US$ 28. Use the button above and write in English.</div>
 </div>
 <form id="f" novalidate>
 <label for="nome">Nome e empresa</label><input id="nome" name="nome" required maxlength="120" autocomplete="name">
 <label for="contato">E-mail ou WhatsApp</label><input id="contato" name="contato" required maxlength="160" autocomplete="email">
 <div class="duo">
 <div><label for="servico">Serviço</label><select id="servico" name="servico">
-<option>Pacote do dia (R$ 120)</option><option>PDF para planilha</option><option>Limpeza de planilha</option><option>OCR em lote</option><option>Tabelas difíceis</option><option>Pesquisa com fonte</option><option>Automação em Python</option><option>Não sei ainda</option></select></div>
+<option>Pacote do dia (R$ 120)</option><option>Passou do pacote, quero orçamento</option><option>Não sei ainda</option></select></div>
 <div><label for="volume">Quantidade</label><input id="volume" name="volume" maxlength="120" placeholder="ex.: 8 páginas"></div>
 </div>
 <label for="descricao">O que você quer receber</label><textarea id="descricao" name="descricao" required maxlength="3000" placeholder="ex.: extrato do banco em PDF, quero data, descrição e valor em colunas"></textarea>
 <input class="isca" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="bt p" type="submit">Pedir amostra grátis →</button>
 <div id="msg" role="status"></div>
-<p class="priv">Seus dados servem só para responder este pedido. Não envie documentos aqui.</p>
+<p class="priv">O arquivo vai no WhatsApp. Aqui é só o pedido, sem anexo. Seus dados servem só para eu responder.</p>
 </form>
 </div></section>
 
-<footer><div class="w"><span>Vinícius Freire · engenharia de dados · Belém-PA</span><span>Pedido por e-mail: <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra">vpaes.freire02@gmail.com</a></span></div></footer>
+<footer><div class="w"><span>Vinícius Freire · engenharia de dados · Belém-PA</span><span><a data-zap href="#pedir">WhatsApp</a> · <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra">vpaes.freire02@gmail.com</a></span></div></footer>
 
 <script>
+const ZAP="https://wa.me/5591992875776?text="+encodeURIComponent("Oi, Vinícius. Quero a amostra grátis do pacote de R$ 120. Vou mandar 1 página ou 50 linhas nesta conversa.");
+document.querySelectorAll("[data-zap]").forEach(a=>{a.href=ZAP;});
 const ENDPOINT="https://macbook-pro-de-vincius.tail3c7490.ts.net:10000/orcamento";
 const f=document.getElementById("f"),msg=document.getElementById("msg");
 f.addEventListener("submit",async e=>{
