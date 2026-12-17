@@ -251,7 +251,7 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </form>
 </div></section>
 
-<footer><div class="w"><span>Vinícius Freire · engenharia de dados · Belém-PA</span><span>Pedido por e-mail: <a href="mailto:contato@resonanza.com.br?subject=Pedido%20de%20amostra">contato@resonanza.com.br</a></span></div></footer>
+<footer><div class="w"><span>Vinícius Freire · engenharia de dados · Belém-PA</span><span>Pedido por e-mail: <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra">vpaes.freire02@gmail.com</a></span></div></footer>
 
 <script>
 const ENDPOINT="https://macbook-pro-de-vincius.tail3c7490.ts.net:10000/orcamento";
@@ -267,7 +267,7 @@ f.addEventListener("submit",async e=>{
     else throw 0;
   }catch(_){
     const t=encodeURIComponent(`Nome: ${d.get("nome")}\nContato: ${d.get("contato")}\nServiço: ${d.get("servico")}\nQuantidade: ${d.get("volume")}\n\n${d.get("descricao")}`);
-    msg.innerHTML=`Não consegui enviar daqui. <a href="mailto:contato@resonanza.com.br?subject=Pedido%20de%20amostra&body=${t}">Mande por e-mail com um clique</a>.`;
+    msg.innerHTML=`Não consegui enviar daqui. <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra&body=${t}">Mande por e-mail com um clique</a>.`;
   }finally{b.disabled=false}
 });
 </script>
