@@ -259,8 +259,8 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <script>
 const ZAP="https://wa.me/5591992875776?text="+encodeURIComponent("Oi, Vinícius. Quero a amostra grátis do pacote de R$ 120. Vou mandar 1 página ou 50 linhas nesta conversa.");
 document.querySelectorAll("[data-zap]").forEach(a=>{a.href=ZAP;});
-// Cloud Quote API (Azure Function) — zero dependency on personal MacBook; falls back cleanly to WhatsApp/email
-const CLOUD_ENDPOINT="";
+// Cloud Quote API (Live Azure Container App in Sao Paulo) — zero dependency on personal MacBook
+const CLOUD_ENDPOINT="https://plani-limpa.delightfulpond-12f095df.brazilsouth.azurecontainerapps.io/api/orcamento";
 const REF=new URLSearchParams(location.search).get("ref")||"";
 const f=document.getElementById("f"),msg=document.getElementById("msg");
 f.addEventListener("submit",async e=>{
