@@ -259,20 +259,26 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <script>
 const ZAP="https://wa.me/5591992875776?text="+encodeURIComponent("Oi, Vinícius. Quero a amostra grátis do pacote de R$ 120. Vou mandar 1 página ou 50 linhas nesta conversa.");
 document.querySelectorAll("[data-zap]").forEach(a=>{a.href=ZAP;});
-const ENDPOINT="https://macbook-pro-de-vincius.tail3c7490.ts.net:10000/orcamento";
+// Cloud Quote API (Live Azure Container App in Sao Paulo) — zero dependency on personal MacBook
+const CLOUD_ENDPOINT="https://plani-limpa.delightfulpond-12f095df.brazilsouth.azurecontainerapps.io/api/orcamento";
+const REF=new URLSearchParams(location.search).get("ref")||"";
 const f=document.getElementById("f"),msg=document.getElementById("msg");
 f.addEventListener("submit",async e=>{
   e.preventDefault();
   const d=new FormData(f);
+  if(REF)d.set("ref",REF);
   if(d.get("nome").trim().length<2||d.get("contato").trim().length<6||d.get("descricao").trim().length<5){msg.textContent="Preencha nome, contato e o que você quer receber.";return}
   const b=f.querySelector("button");b.disabled=true;msg.textContent="Enviando…";
+  const summary=`Nome: ${d.get("nome")}\nContato: ${d.get("contato")}\nServiço: ${d.get("servico")}\nQuantidade: ${d.get("volume")}${REF?`\nCanal: ${REF}`:""}\n\n${d.get("descricao")}`;
   try{
-    const r=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(d)});
+    if(!CLOUD_ENDPOINT)throw 0;
+    const r=await fetch(CLOUD_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(d)});
     if(r.ok){f.reset();msg.innerHTML="<b>Recebido.</b> Respondo em até 30 minutos no horário comercial."}
     else throw 0;
   }catch(_){
-    const t=encodeURIComponent(`Nome: ${d.get("nome")}\nContato: ${d.get("contato")}\nServiço: ${d.get("servico")}\nQuantidade: ${d.get("volume")}\n\n${d.get("descricao")}`);
-    msg.innerHTML=`Não consegui enviar daqui. <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra&body=${t}">Mande por e-mail com um clique</a>.`;
+    const t=encodeURIComponent(summary);
+    const waUrl="https://wa.me/5591992875776?text="+t;
+    msg.innerHTML=`Envie direto com um clique: <a href="${waUrl}" target="_blank" rel="noopener"><b>WhatsApp</b></a> ou <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra&body=${t}"><b>E-mail</b></a>.`;
   }finally{b.disabled=false}
 });
 </script>
